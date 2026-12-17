@@ -1,7 +1,4 @@
-# College Management System
-
-Student Management System project containing a React/Vite frontend and a Node.js/Express backend.
-
-## Project archive
-
-See `deploy-ready.zip` for the complete project source.
+# Student Management System (MERN)
+Roles: Admin, Faculty, Student. Quick Demo Access on the login page.
+Local: backend -> npm install, npm run dev | frontend -> npm install, npm run dev
+Deploy: build = `npm run build`, start = `npm start` (see backend/.env.example for variables)
